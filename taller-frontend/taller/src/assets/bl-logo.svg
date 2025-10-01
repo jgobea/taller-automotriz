@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="40" rx="6" fill="#585556"/>
+  <text x="12" y="26" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18">BL</text>
+  <rect x="50" y="8" width="60" height="24" rx="4" fill="#C11421"/>
+  <text x="58" y="26" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14">Tyre</text>
+</svg>
